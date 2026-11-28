@@ -1,8 +1,8 @@
 # Memory System V2
 
-Add long-term memory to Node.js chat apps. The SDK saves conversation text and retrieves relevant content for the model when users ask follow-up questions.
+Memory System V2 is a long-term memory SDK for Node.js chat apps. When earlier messages have dropped out of the model’s context, the SDK uses the current question to search the same user’s conversation and includes relevant passages in their original wording in the request to the chat model.
 
-Supports ordinary and streamed text through OpenAI-compatible Chat Completions. An embedding provider is required.
+The SDK wraps your app’s existing OpenAI-compatible Chat Completions call and saves each completed exchange in your app’s SQLite database. You can run the embedding model yourself or use a provider’s API.
 
 [中文说明](README.zh-CN.md) · [Download package](https://github.com/ziningshu-code/memory-system-mvp/releases/download/v0.5.0-beta.3/memory-system-v2-0.5.0-beta.3.tgz)
 
